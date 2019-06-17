@@ -29,6 +29,16 @@ In order to distinguish who owns the measurements, we use a set of prometheus la
 So we we can accurately get any data, if necessary.
 
 ## Read
-While reading the data, we need to return the location set for the given time.
+While reading the data, we need to return the location set for the given time in measurement structure.
 
-To solve this problem, an iterator is created for each dimension in the session.
+To solve this problem, created iterator for each location in the session (Issue: now can not filter by label, but after first iterate all location not in session disappeared).
+
+Algorithm of get locations set:
+1. Create map (map[Session]LocationIterator);
+2. Do iteration;
+3. Store time of first iteration for each location;
+4. Get minimum time and set as current time;
+5. Get all Session from map with same time;
+6. Get data and create measurement;
+7. Do iteration for Sessions in step 5;
+8. Repeat from step 3, while data is over.
