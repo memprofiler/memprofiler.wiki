@@ -25,3 +25,5 @@ In order to distinguish who owns the measurements, we use a set of prometheus la
 1. SessionLabel - stores session id;
 2. MetadataLabel - stores serialized Callstack structure;
 3. MetricTypeLabel - stores info about memory usage type.
+
+So we we can accurately get any data, if necessary.
