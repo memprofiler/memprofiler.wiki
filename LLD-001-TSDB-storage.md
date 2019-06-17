@@ -17,11 +17,11 @@ message Location {
     Callstack callstack = 2;
 }
 ```
-It should be noted that the Location structure contains a set of dimensions (alloc_objects, alloc_bytes, free_objects, free_bytes).
+It should be noted that the Location structure contains a set of dimensions (_alloc_objects_, _alloc_bytes_, _free_objects_, _free_bytes_).
 
 We iterates over locations and write each memory usage data separately.
 
-In order to distinguish who owns the measurements, we use a set of prometheus labels:
+In order to distinguish who owns the measurements, we use a set of prometheus labels when write data:
 1. SessionLabel - stores session id;
 2. MetadataLabel - stores serialized Callstack structure;
 3. MetricTypeLabel - stores info about memory usage type.
