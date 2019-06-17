@@ -18,6 +18,7 @@ message Location {
 }
 ```
 It should be noted that the Location structure contains a set of dimensions (alloc_objects, alloc_bytes, free_objects, free_bytes).
+
 We iterates over locations and write each memory usage data separately.
 
 In order to distinguish who owns the measurements, we use a set of prometheus labels:
