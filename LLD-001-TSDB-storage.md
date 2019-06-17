@@ -17,7 +17,7 @@ message Location {
     Callstack callstack = 2;
 }
 ```
-It should be noted that the Location structure contains a set of dimensions (_alloc_objects_, _alloc_bytes_, _free_objects_, _free_bytes_).
+It should be noted that the _MemoryUsage_ structure contains a set of dimensions (_alloc_objects_, _alloc_bytes_, _free_objects_, _free_bytes_).
 
 We iterates over locations and write each memory usage data separately.
 
