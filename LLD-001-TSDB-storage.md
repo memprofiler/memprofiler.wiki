@@ -27,3 +27,8 @@ In order to distinguish who owns the measurements, we use a set of prometheus la
 3. MetricTypeLabel - stores info about memory usage type.
 
 So we we can accurately get any data, if necessary.
+
+## Read
+While reading the data, we need to return the location set for the given time.
+
+To solve this problem, an iterator is created for each dimension in the session.
